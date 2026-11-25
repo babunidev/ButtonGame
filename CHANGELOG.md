@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-25 — screenshots in the development journal
+
+- `docs/DEVLOG.md`: the two 13 November 2026 entries now show the development screenshots taken that day (high scores before and after reaction time and APM, the public server test, the babuni.dev play module and the live game). The images are web-sized WebP copies published on babuni.dev; on babuni.dev the journal shows them as small thumbnails that open large. No code changed. Claude Code (Claude Opus 5.5).
+
 ## 2026-11-19 — human–AI collaboration record
 
 - Added a rule to `AGENTS.md` and `docs/DOCUMENTATION.md`: `docs/AI_COLLABORATION.md` takes no dated entries; contributions are recorded in the journal and changelog. Claude Code (Claude Opus 5.5).
